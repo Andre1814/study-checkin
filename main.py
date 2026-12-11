@@ -110,7 +110,7 @@ def save_report(records,goal):
         f.write(f"学习天数: {len(set(record["date"] for record in records))} 天\n")
         f.write(f"总时长: {total_minutes} 分钟\n")
         f.write(f"达标天数: {pass_days} 天\n")
-        f.write(f"平均每天: {total_minutes / len(set(record["date"] for record in records)):2f} 分钟\n")
+        f.write(f"平均每天: {total_minutes / len(set(record["date"] for record in records)):.2f} 分钟\n")
         f.write(f"科目汇总:\n")
         for subject, minutes in per_subject.items():
             f.write(f"  {subject}: {minutes} 分钟\n")
